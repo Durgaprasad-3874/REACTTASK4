@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 350px;
+  margin: 80px auto;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s ease;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.light {
+  background-color: #ffffff;
+  color: #222;
+}
+
+.dark {
+  background-color: #222;
+  color: #fff;
+}
+
+.counter h2 {
+  font-size: 55px;
+  margin: 20px 0;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+button {
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.increment {
+  background-color: green;
+}
+
+.decrement {
+  background-color: red;
+}
+
+.reset {
+  background-color: blue;
+}
+
+.theme-btn {
+  background-color: purple;
+  margin-top: 10px;
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .counter h2 {
+    font-size: 40px;
+  }
+}
